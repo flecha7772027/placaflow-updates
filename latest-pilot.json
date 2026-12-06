@@ -1,10 +1,10 @@
 {
-    "version":  "0.4.32",
-    "channel":  "pilot",
-    "releaseDate":  "2026-11-22",
-    "notes":  "Prueba final de actualización online desde PlacaFlow 0.4.31.",
-    "installerUrl":  "https://github.com/flecha7772027/placaflow-updates/releases/download/v0.4.32-piloto/PlacaFlow_Setup_0.4.32_PILOTO.exe",
-    "sha256":  "3411E1142E52B2EE6019C391F0F0F9DFDAC17F85041DB8B309EEF69390006C6E",
-    "size":  3240933,
-    "mandatory":  false
+  "version": "0.4.39",
+  "channel": "pilot",
+  "releaseDate": "2026-12-06",
+  "notes": "Corrección para reoptimizar pedidos al cambiar fabricante; prueba piloto del actualizador.",
+  "installerUrl": "https://github.com/flecha7772027/placaflow-updates/releases/download/v0.4.39-piloto/PlacaFlow_Setup_0.4.39_PILOTO.exe",
+  "sha256": "CF8B814451EAB01FA686ADBC29F88A9A42664DFA364B33CFB55BB9A9E1D256C5",
+  "size": 3260230,
+  "mandatory": false
 }
