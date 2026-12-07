@@ -1,10 +1,10 @@
 {
-  "version": "0.4.39",
-  "channel": "pilot",
-  "releaseDate": "2026-12-06",
-  "notes": "Corrección para reoptimizar pedidos al cambiar fabricante; prueba piloto del actualizador.",
-  "installerUrl": "https://github.com/flecha7772027/placaflow-updates/releases/download/v0.4.39-piloto/PlacaFlow_Setup_0.4.39_PILOTO.exe",
-  "sha256": "CF8B814451EAB01FA686ADBC29F88A9A42664DFA364B33CFB55BB9A9E1D256C5",
-  "size": 3260230,
-  "mandatory": false
+    "version":  "0.4.40",
+    "channel":  "pilot",
+    "releaseDate":  "2026-12-06",
+    "notes":  "Mejora de Configuración para administrar formatos y colores del fabricante seleccionado, asociar colores existentes sin duplicarlos y agregar colores nuevos.",
+    "installerUrl":  "https://github.com/flecha7772027/placaflow-updates/releases/download/v0.4.40-piloto/PlacaFlow_Setup_0.4.40_PILOTO.exe",
+    "sha256":  "7DF198C2EE8A93F80ED3160DF195393536969DC0C2A2FBCFBB778B052195FE48",
+    "size":  3262852,
+    "mandatory":  false
 }
