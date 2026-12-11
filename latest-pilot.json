@@ -1,10 +1,10 @@
 {
-  "version": "0.4.41",
-  "channel": "pilot",
-  "releaseDate": "2026-12-09",
-  "notes": "Optimización de corte: mejor agrupación práctica de piezas repetidas con secuencia guillotina validada. Corrección de Quitar línea. Se conserva la recuperación local compatible; la recuperación central por correo queda para una entrega posterior.",
-  "installerUrl": "https://github.com/flecha7772027/placaflow-updates/releases/download/v0.4.41-piloto/PlacaFlow_Setup_0.4.41_PILOTO.exe",
-  "sha256": "11EC91A90D2C63427546334D5E953C4265A693B12BE7F777377F0434DACA01C5",
-  "size": 3263876,
-  "mandatory": false
+    "version":  "0.4.42",
+    "channel":  "pilot",
+    "releaseDate":  "2026-12-11",
+    "notes":  "PlacaFlow 0.4.42 PILOTO. Recuperación asistida de contraseña para instalaciones existentes.",
+    "installerUrl":  "https://github.com/flecha7772027/placaflow-updates/releases/download/v0.4.42-piloto/PlacaFlow_Setup_0.4.42_PILOTO.exe",
+    "sha256":  "4150588B236FE79A278962027DBD5B90B985ACDE1D1FD46A7B86CEDBC3148A07",
+    "size":  3270877,
+    "mandatory":  false
 }
