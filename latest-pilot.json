@@ -1,10 +1,10 @@
 {
-    "version":  "0.4.42",
+    "version":  "0.4.43",
     "channel":  "pilot",
-    "releaseDate":  "2026-12-11",
-    "notes":  "PlacaFlow 0.4.42 PILOTO. Recuperación asistida de contraseña para instalaciones existentes.",
-    "installerUrl":  "https://github.com/flecha7772027/placaflow-updates/releases/download/v0.4.42-piloto/PlacaFlow_Setup_0.4.42_PILOTO.exe",
-    "sha256":  "4150588B236FE79A278962027DBD5B90B985ACDE1D1FD46A7B86CEDBC3148A07",
-    "size":  3270877,
+    "releaseDate":  "2026-12-15",
+    "notes":  "PlacaFlow 0.4.43 PILOTO. Nuevo diseño visual estilo neón en modo claro y oscuro. El optimizador de corte no cambia.",
+    "installerUrl":  "https://github.com/flecha7772027/placaflow-updates/releases/download/v0.4.43-piloto/PlacaFlow_Setup_0.4.43_PILOTO.exe",
+    "sha256":  "7865C64C88EC7D4965EFC52B6A08E2633B6B9EAB2C9CEEF09543908439117404",
+    "size":  3271441,
     "mandatory":  false
 }
