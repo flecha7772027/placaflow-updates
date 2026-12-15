@@ -1,10 +1,10 @@
 {
-    "version":  "0.4.43",
+    "version":  "0.4.44",
     "channel":  "pilot",
     "releaseDate":  "2026-12-15",
-    "notes":  "PlacaFlow 0.4.43 PILOTO. Nuevo diseño visual estilo neón en modo claro y oscuro. El optimizador de corte no cambia.",
-    "installerUrl":  "https://github.com/flecha7772027/placaflow-updates/releases/download/v0.4.43-piloto/PlacaFlow_Setup_0.4.43_PILOTO.exe",
-    "sha256":  "7865C64C88EC7D4965EFC52B6A08E2633B6B9EAB2C9CEEF09543908439117404",
-    "size":  3271441,
+    "notes":  "PlacaFlow 0.4.44 PILOTO. Nuevo botón NOVEDADES, textos sin nombres propios y mejoras visuales en fechas y pestañas. El optimizador de corte no cambia.",
+    "installerUrl":  "https://github.com/flecha7772027/placaflow-updates/releases/download/v0.4.44-piloto/PlacaFlow_Setup_0.4.44_PILOTO.exe",
+    "sha256":  "F7B90DF1F48580B789CC41162EF18F1DED91F569E6D9091C1B2A3ABB59FC6AC1",
+    "size":  3272380,
     "mandatory":  false
 }
