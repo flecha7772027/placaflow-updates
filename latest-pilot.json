@@ -1,10 +1,10 @@
 {
-    "version":  "0.4.44",
+    "version":  "0.4.45",
     "channel":  "pilot",
     "releaseDate":  "2026-12-15",
-    "notes":  "PlacaFlow 0.4.44 PILOTO. Nuevo botón NOVEDADES, textos sin nombres propios y mejoras visuales en fechas y pestañas. El optimizador de corte no cambia.",
-    "installerUrl":  "https://github.com/flecha7772027/placaflow-updates/releases/download/v0.4.44-piloto/PlacaFlow_Setup_0.4.44_PILOTO.exe",
-    "sha256":  "F7B90DF1F48580B789CC41162EF18F1DED91F569E6D9091C1B2A3ABB59FC6AC1",
-    "size":  3272380,
+    "notes":  "PlacaFlow 0.4.45 PILOTO. Nuevo: metros de canto, presupuesto para WhatsApp o impresión y etiquetas por pieza. Pestañas enteras y menú AYUDA sin recuadro. El optimizador de corte no cambia.",
+    "installerUrl":  "https://github.com/flecha7772027/placaflow-updates/releases/download/v0.4.45-piloto/PlacaFlow_Setup_0.4.45_PILOTO.exe",
+    "sha256":  "A9CDC5BCA627A5958724C94C1B80F7F6AF5F9423A87A35FC9954DDBCB724A549",
+    "size":  3277875,
     "mandatory":  false
 }
