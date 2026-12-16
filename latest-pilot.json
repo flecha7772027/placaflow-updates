@@ -1,10 +1,10 @@
 {
-    "version":  "0.4.45",
+    "version":  "0.4.46",
     "channel":  "pilot",
-    "releaseDate":  "2026-12-15",
-    "notes":  "PlacaFlow 0.4.45 PILOTO. Nuevo: metros de canto, presupuesto para WhatsApp o impresión y etiquetas por pieza. Pestañas enteras y menú AYUDA sin recuadro. El optimizador de corte no cambia.",
-    "installerUrl":  "https://github.com/flecha7772027/placaflow-updates/releases/download/v0.4.45-piloto/PlacaFlow_Setup_0.4.45_PILOTO.exe",
-    "sha256":  "A9CDC5BCA627A5958724C94C1B80F7F6AF5F9423A87A35FC9954DDBCB724A549",
-    "size":  3277875,
+    "releaseDate":  "2026-12-16",
+    "notes":  "PlacaFlow 0.4.46 PILOTO. Nuevo: orden de corte por lonjas con el cliente de cada pieza, retazos GUARDAR opcionales y números de pieza más grandes en el plano. El optimizador de corte no cambia.",
+    "installerUrl":  "https://github.com/flecha7772027/placaflow-updates/releases/download/v0.4.46-piloto/PlacaFlow_Setup_0.4.46_PILOTO.exe",
+    "sha256":  "B562B4262D5A75B1FA8CFDF1C2879F5125532678F7C16C5E9136B55AF3E4D149",
+    "size":  3280677,
     "mandatory":  false
 }
