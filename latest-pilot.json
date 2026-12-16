@@ -1,10 +1,10 @@
 {
-    "version":  "0.4.46",
+    "version":  "0.4.47",
     "channel":  "pilot",
     "releaseDate":  "2026-12-16",
-    "notes":  "PlacaFlow 0.4.46 PILOTO. Nuevo: orden de corte por lonjas con el cliente de cada pieza, retazos GUARDAR opcionales y números de pieza más grandes en el plano. El optimizador de corte no cambia.",
-    "installerUrl":  "https://github.com/flecha7772027/placaflow-updates/releases/download/v0.4.46-piloto/PlacaFlow_Setup_0.4.46_PILOTO.exe",
-    "sha256":  "B562B4262D5A75B1FA8CFDF1C2879F5125532678F7C16C5E9136B55AF3E4D149",
-    "size":  3280677,
+    "notes":  "PlacaFlow 0.4.47 PILOTO. Arreglo: la orden de corte ya no sale con renglones encimados; avisa cuando una lonja ocupa todo el ancho o tiene piezas en varias filas. El optimizador de corte no cambia.",
+    "installerUrl":  "https://github.com/flecha7772027/placaflow-updates/releases/download/v0.4.47-piloto/PlacaFlow_Setup_0.4.47_PILOTO.exe",
+    "sha256":  "9F70C18EFE03E1C29F4815506469459BA1B8BA7348702C8577F2558E5CBD2EAF",
+    "size":  3281161,
     "mandatory":  false
 }
